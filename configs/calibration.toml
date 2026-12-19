@@ -1,0 +1,9 @@
+[optimization]
+method = "projected_gd"
+maxiters = 200
+grad_method = "forward"
+lr = 0.05
+
+[bounds]
+lower = [1e-4]
+upper = [2.0]

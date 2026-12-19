@@ -1,0 +1,14 @@
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
+Manifest.toml
+.julia/
+outputs/*
+!outputs/.gitkeep
+figures/*.png
+figures/*.pdf
+.DS_Store
+.vscode/
+.idea/
+*~
+notebooks/.pluto_*/
