@@ -7,6 +7,8 @@ A research-grade Julia package that investigates when gradients obtained by diff
 > **Research question**  
 > Can differentiable numerical methods make complex financial models easier to calibrate, optimize, and validate *while preserving numerical reliability*?
 
+📢 **Release Notice:** This repository contains the complete codebase for this project, engineered between *March 10, 2026* and *December 18, 2026*. The work was developed intermittently alongside other research software and has been packaged in full for public viewing and use. The focus is gradient reliability for calibration and sensitivity — finite differences versus forward-mode AD on controlled financial models — not a trading system and not a claim of market edge.
+
 Automatic differentiation through a model does **not** automatically guarantee that the resulting gradient faithfully represents the intended mathematical sensitivity. DifferentiableMarkets quantifies accuracy, stability, and calibration impact of multiple differentiation strategies.
 
 ---
